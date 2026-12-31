@@ -1,9 +1,11 @@
 import dotenv from 'dotenv';
 import { DataSource } from 'typeorm';
+import { ExpenseDraftModel } from './models/ExpenseDraftModel';
 import { ExpenseModel } from './models/ExpenseModel';
 import { ExpenseParticipantModel } from './models/ExpenseParticipantModel';
 import { GroupModel } from './models/GroupModel';
 import { InvitationModel } from './models/InvitationModel';
+import { McpTokenModel } from './models/McpTokenModel';
 import { PaymentModel } from './models/PaymentModel';
 import { UserGroupModel } from './models/UserGroupModel';
 import { UserModel } from './models/UserModel';
@@ -18,6 +20,8 @@ const entities = [
   ExpenseParticipantModel,
   InvitationModel,
   PaymentModel,
+  McpTokenModel,
+  ExpenseDraftModel,
 ];
 
 const sharedOptions = {

@@ -17,6 +17,12 @@ A RESTful API built with **Node.js + TypeScript** for managing shared expenses b
 
 ---
 
+## 🤖 MCP
+
+Load and query group expenses from Claude: see [docs/mcp.md](docs/mcp.md).
+
+---
+
 ## 🌐 Tech Stack
 
 - **Node.js + Express**
