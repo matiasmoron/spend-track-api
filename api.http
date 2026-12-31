@@ -40,3 +40,12 @@ Content-Type: application/json
 
 ### Method to check if the API is running
 GET http://localhost:8080/api/
+
+### Create a personal MCP token (use the JWT returned by login)
+POST http://localhost:8081/api/mcp-tokens
+Content-Type: application/json
+Authorization: Bearer {{jwt}}
+
+{
+  "name": "Claude"
+}
